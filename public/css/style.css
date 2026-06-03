@@ -1,0 +1,255 @@
+/* ===============================
+   RESET DASAR
+=================================*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===============================
+   BODY
+=================================*/
+body{
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    padding: 30px;
+    color: #333;
+}
+
+/* ===============================
+   CONTAINER
+=================================*/
+.container{
+    max-width: 1400px;
+    margin: auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* ===============================
+   JUDUL
+=================================*/
+.title{
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.title h1{
+    font-size: 34px;
+    color: #2c3e50;
+}
+
+/* ===============================
+   TOMBOL ATAS
+=================================*/
+.top-action{
+    text-align: right;
+    margin-bottom: 18px;
+}
+
+/* ===============================
+   ALERT
+=================================*/
+.alert{
+    background: #d4edda;
+    color: #155724;
+    padding: 14px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/* ===============================
+   TOMBOL UMUM
+=================================*/
+.btn{
+    display: inline-block;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn-add{
+    background: #28a745;
+}
+
+.btn-add:hover{
+    background: #218838;
+}
+
+.btn-edit{
+    background: #007bff;
+}
+
+.btn-edit:hover{
+    background: #0069d9;
+}
+
+.btn-delete{
+    background: #dc3545;
+}
+
+.btn-delete:hover{
+    background: #c82333;
+}
+
+.btn-back{
+    background: #28a745;
+}
+
+.btn-back:hover{
+    background: #218838;
+}
+
+.btn-save{
+    background: #007bff;
+}
+
+.btn-save:hover{
+    background: #0056b3;
+}
+
+/* ===============================
+   TABLE
+=================================*/
+.table-wrapper{
+    max-height: 600px;
+    overflow-y: auto;
+    overflow-x: auto;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1100px;
+}
+
+th{
+    background: #343a40;
+    color: white;
+    padding: 14px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}
+
+td{
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+tr:nth-child(even){
+    background: #f8f9fa;
+}
+
+tr:hover{
+    background: #eaf4ff;
+}
+
+td:nth-child(6){
+    text-align: left;
+    max-width: 300px;
+    word-wrap: break-word;
+}
+
+/* ===============================
+   AKSI
+=================================*/
+.aksi{
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    align-items: center;
+}
+
+form{
+    display: inline;
+}
+
+/* ===============================
+   FORM TAMBAH DATA
+=================================*/
+.form-container{
+    max-width: 650px;
+    margin: auto;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+}
+
+.form-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.form-header h1{
+    font-size: 36px;
+    color: #2c3e50;
+}
+
+.form-group{
+    margin-bottom: 18px;
+}
+
+.form-group label{
+    display: block;
+    font-weight: bold;
+    margin-bottom: 7px;
+    color: #444;
+}
+
+.form-control{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.form-control:focus{
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 6px rgba(0,123,255,0.25);
+}
+
+textarea.form-control{
+    resize: vertical;
+    min-height: 100px;
+}
+
+.form-action{
+    margin-top: 25px;
+}
+
+/* ===============================
+   SCROLLBAR
+=================================*/
+.table-wrapper::-webkit-scrollbar{
+    width: 10px;
+    height: 10px;
+}
+
+.table-wrapper::-webkit-scrollbar-thumb{
+    background: #999;
+    border-radius: 10px;
+}
+
+.table-wrapper::-webkit-scrollbar-thumb:hover{
+    background: #666;
+}
